@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="ar" dir="rtl">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>منهج — حضانة · يلا نستكشف: كل حاجة عنّي</title>
+<title>Manhaj — KG · Let's Explore: All About Me</title>
 <style>
   :root{
     --cream:#FFF9F0; --card:#FFFFFF; --ink:#22303C; --muted:#6B7A88;
@@ -14,7 +14,7 @@
   html,body{margin:0;padding:0}
   body{
     background:var(--cream); color:var(--ink);
-    font-family:"Segoe UI","Noto Naskh Arabic",Tahoma,system-ui,-apple-system,sans-serif;
+    font-family:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
     font-size:20px; line-height:1.7; padding-bottom:96px;
   }
   .wrap{max-width:760px;margin:0 auto;padding:14px 14px 24px}
@@ -85,7 +85,7 @@
   .opt{
     min-height:68px; border-radius:18px; border:2px solid var(--line); background:#fff;
     font-family:inherit; font-size:20px; font-weight:700; color:var(--ink); cursor:pointer;
-    display:flex; align-items:center; gap:12px; padding:10px 14px; text-align:right;
+    display:flex; align-items:center; gap:12px; padding:10px 14px; text-align:left;
   }
   .opt img{width:52px;height:52px}
   .opt.ok{background:var(--green-soft); border-color:#9BD8A8}
@@ -145,59 +145,59 @@
 <header class="top">
   <div class="stars" aria-live="polite"><svg class="star-ico" aria-hidden="true"><use href="#i-star"/></svg><span class="num" id="starCount">0</span></div>
   <div class="grow"></div>
-  <button class="icon-btn" id="soundBtn" aria-pressed="true" aria-label="الصوت شغال" title="الصوت"><svg aria-hidden="true"><use href="#i-sound"/></svg></button>
+  <button class="icon-btn" id="soundBtn" aria-pressed="true" aria-label="Sound on" title="Sound"><svg aria-hidden="true"><use href="#i-sound"/></svg></button>
 </header>
 
 <div class="wrap">
-  <h1>يلا نستكشف — كل حاجة عنّي</h1>
-  <p class="sub">حضانة · أوّل درس في وحدة «كل حاجة عنّي»</p>
+  <h1>Let's Explore — All About Me</h1>
+  <p class="sub">KG · First lesson in the unit All About Me</p>
 
-  <nav class="tabs" role="tablist" aria-label="أقسام الدرس">
-    <button role="tab" id="tab-learn" aria-selected="true" aria-controls="panel-learn"><svg class="em" aria-hidden="true"><use href="#i-book"/></svg>اتعلم</button>
-    <button role="tab" id="tab-practice" aria-selected="false" aria-controls="panel-practice"><svg class="em" aria-hidden="true"><use href="#i-pencil"/></svg>تدريب</button>
-    <button role="tab" id="tab-quiz" aria-selected="false" aria-controls="panel-quiz"><svg class="em" aria-hidden="true"><use href="#i-trophy"/></svg>كويز</button>
+  <nav class="tabs" role="tablist" aria-label="Lesson sections">
+    <button role="tab" id="tab-learn" aria-selected="true" aria-controls="panel-learn"><svg class="em" aria-hidden="true"><use href="#i-book"/></svg>Learn</button>
+    <button role="tab" id="tab-practice" aria-selected="false" aria-controls="panel-practice"><svg class="em" aria-hidden="true"><use href="#i-pencil"/></svg>Practice</button>
+    <button role="tab" id="tab-quiz" aria-selected="false" aria-controls="panel-quiz"><svg class="em" aria-hidden="true"><use href="#i-trophy"/></svg>Quiz</button>
   </nav>
 
   <section class="tab active" id="panel-learn" role="tabpanel" aria-labelledby="tab-learn">
     <div class="card guide">
-      <img src="data:image/png;base64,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" alt="Gemi الأورانجوتان">
+      <img src="data:image/png;base64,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" alt="Gemi the orangutan">
       <div>
-        <p>أنا Gemi. النهاردة هنتكلم عن نفسنا: اسمي، وإيه الحاجات اللي محتاجها كل يوم.</p>
+        <p>I'm Gemi. Today we'll talk about ourselves: my name, and the things I need every day.</p>
       </div>
     </div>
-    <button class="say" data-say="أنا Gemi. النهاردة هنتكلم عن نفسنا: اسمي، وإيه الحاجات اللي محتاجها كل يوم."><svg aria-hidden="true" style="vertical-align:-4px;margin-inline-end:6px"><use href="#i-sound"/></svg>اسمع Gemi</button>
+    <button class="say" data-say="I'm Gemi. Today we'll talk about ourselves: my name, and the things I need every day."><svg aria-hidden="true" style="vertical-align:-4px;margin-inline-end:6px"><use href="#i-sound"/></svg>Hear Gemi</button>
 
-    <h2>إيه اللي محتاجه كل يوم؟</h2>
+    <h2>What do I need every day?</h2>
     <div class="grid2" id="needs"></div>
 
-    <h2>كلمة النهاردة</h2>
+    <h2>Today's word</h2>
     <div class="word">
       <span class="big" dir="ltr">me</span>
       <div>
-        <div style="font-weight:800">معناها: أنا</div>
-        <div style="color:var(--muted);font-size:17px">Look at me! — بصّ عليّا!</div>
+        <div style="font-weight:800">It means: me</div>
+        <div style="color:var(--muted);font-size:17px">Look at me!</div>
       </div>
     </div>
-    <button class="say" style="margin-top:10px" data-say="me. معناها: أنا. Look at me!"><svg aria-hidden="true" style="vertical-align:-4px;margin-inline-end:6px"><use href="#i-sound"/></svg>اسمع الكلمة</button>
+    <button class="say" style="margin-top:10px" data-say="me. It means me. Look at me!"><svg aria-hidden="true" style="vertical-align:-4px;margin-inline-end:6px"><use href="#i-sound"/></svg>Hear the word</button>
 
-    <h2>أصحابنا</h2>
+    <h2>Our friends</h2>
     <div class="grid2" id="friends"></div>
   </section>
 
   <section class="tab" id="panel-practice" role="tabpanel" aria-labelledby="tab-practice">
     <div class="card guide">
-      <img src="data:image/png;base64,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" alt="Mia الفراشة">
-      <div><p>أنا Mia. يلا نلعب: وصّل الصورة بالكلمة.</p></div>
+      <img src="data:image/png;base64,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" alt="Mia the butterfly">
+      <div><p>I'm Mia. Let's play: match the picture to the word.</p></div>
     </div>
 
-    <h2>١) وصّل الصورة بالكلمة</h2>
+    <h2>1) Match the picture to the word</h2>
     <div class="pairs">
       <div class="pcol" id="matchLeft"></div>
       <div class="pcol" id="matchRight"></div>
     </div>
     <div class="msg" id="matchMsg"></div>
 
-    <h2>٢) صح ولا غلط؟</h2>
+    <h2>2) True or false?</h2>
     <div id="tfBox"></div>
   </section>
 
@@ -206,22 +206,22 @@
   </section>
 
   <div id="parentsPanel">
-    <h3>للأهل — عن الدرس ده</h3>
+    <h3>For parents — About this lesson</h3>
     <ul>
-      <li><strong>الهدف:</strong> الطفل يقول اسمه، ويختار حاجة محتاجها (ياكل · يشرب · ينام · يغسل إيده)، ويعرف إن <span dir="ltr">me</span> معناها «أنا».</li>
-      <li><strong>المصدر:</strong> Cambridge Early Years Learner's Book 1A — وحدة Block 1: All about me، أوّل درس Let's Explore، صفحة ٤ (الترتيب والموضوع فقط؛ النص والصور مكتوبين من الأول).</li>
-      <li><strong>الوقت:</strong> من ٦ لـ ١٠ دقايق. لو الطفل زهق، وقّف وارجع له بعدين — مفيش وقت محدد.</li>
-      <li><strong>طريقة المساعدة:</strong> اسأله «إنت محتاج إيه؟» وسيبه يختار. لو غلط، اسأله تاني بدل ما تقوله الإجابة.</li>
-      <li><strong>النجوم:</strong> نجمة لكل إجابة صح. النتيجة مش امتحان — دي مجرد لعب.</li>
-      <li><strong>الصوت:</strong> بيستخدم صوت الجهاز نفسه (Web Speech). لو مفيش صوت عربي على الجهاز، الزرار هيسكت — الكلام مكتوب دايماً.</li>
+      <li><strong>Goal:</strong> the child says their name, picks something they need (eat · drink · sleep · wash hands), and learns that <span dir="ltr">me</span> means I.</li>
+      <li><strong>Source:</strong> Cambridge Early Years Learner's Book 1A — unit Block 1: All about me, first lesson Let's Explore, page 4 (order and topic only; all text and pictures are original).</li>
+      <li><strong>Time:</strong> 6 to 10 minutes. If the child gets tired, stop and come back later — there is no fixed time.</li>
+      <li><strong>How to help:</strong> ask "What do you need?" and let them choose. If they get it wrong, ask again instead of telling them the answer.</li>
+      <li><strong>Stars:</strong> one star for each right answer. The score is not a test — it is just play.</li>
+      <li><strong>Sound:</strong> uses the device's own voice (Web Speech). If the device has no English voice, the button stays silent — the words are always on screen.</li>
     </ul>
-    <div class="note">الملف ده شغال من غير إنترنت، ومفيهوش أي بيانات عن الطفل.</div>
+    <div class="note">This file works offline and holds no information about the child.</div>
   </div>
 </div>
 
 <footer class="parents">
   <div class="wrap">
-    <button id="parentsBtn" aria-expanded="false" aria-controls="parentsPanel"><svg aria-hidden="true" style="vertical-align:-3px;margin-inline-end:6px"><use href="#i-family"/></svg>للأهل</button>
+    <button id="parentsBtn" aria-expanded="false" aria-controls="parentsPanel"><svg aria-hidden="true" style="vertical-align:-3px;margin-inline-end:6px"><use href="#i-family"/></svg>For parents</button>
   </div>
 </footer>
 
@@ -257,7 +257,7 @@
     soundOn = !soundOn;
     soundBtn.setAttribute('aria-pressed', String(soundOn));
     soundBtn.innerHTML = '<svg aria-hidden="true"><use href="#i-' + (soundOn ? 'sound' : 'mute') + '"/></svg>';
-    soundBtn.setAttribute('aria-label', soundOn ? 'الصوت شغال' : 'الصوت مقفول');
+    soundBtn.setAttribute('aria-label', soundOn ? 'Sound on' : 'Sound off');
     if (!soundOn && 'speechSynthesis' in window) window.speechSynthesis.cancel();
   });
 
@@ -284,10 +284,10 @@
   });
 
   var needs = [
-    {img: IMG.eat,   label: 'آكل',       say: 'آكل'},
-    {img: IMG.drink, label: 'أشرب',      say: 'أشرب'},
-    {img: IMG.sleep, label: 'أنام',      say: 'أنام'},
-    {img: IMG.wash,  label: 'أغسل إيدي', say: 'أغسل إيدي'}
+    {img: IMG.eat,   label: 'eat',   say: 'eat'},
+    {img: IMG.drink, label: 'drink', say: 'drink'},
+    {img: IMG.sleep, label: 'sleep', say: 'sleep'},
+    {img: IMG.wash,  label: 'wash',  say: 'wash my hands'}
   ];
   var needsBox = document.getElementById('needs');
   needs.forEach(function(n){
@@ -299,16 +299,16 @@
   });
 
   var friends = [
-    {img: IMG.gemi, name: 'Gemi', line: 'بحب آكل الموز!'},
-    {img: IMG.mia,  name: 'Mia',  line: 'بحب أطير!'},
-    {img: IMG.rafi, name: 'Rafi', line: 'بحب أجري!'},
-    {img: IMG.kiho, name: 'Kiho', line: 'لوني بيتغيّر!'}
+    {img: IMG.gemi, name: 'Gemi', line: 'I love bananas!'},
+    {img: IMG.mia,  name: 'Mia',  line: 'I love to fly!'},
+    {img: IMG.rafi, name: 'Rafi', line: 'I love to run!'},
+    {img: IMG.kiho, name: 'Kiho', line: 'I can change colour!'}
   ];
   var friendsBox = document.getElementById('friends');
   friends.forEach(function(f){
     var b = document.createElement('button');
     b.className = 'tile friend';
-    b.setAttribute('data-say', 'أنا ' + f.name + '، ' + f.line);
+    b.setAttribute('data-say', "I'm " + f.name + '. ' + f.line);
     b.innerHTML = '<img src="' + f.img + '" alt="">' +
                   '<span class="en" dir="ltr">' + f.name + '</span>' +
                   '<span>' + f.line + '</span>';
@@ -316,9 +316,9 @@
   });
 
   var matchPairs = [
-    {id: 'eat',   img: IMG.eat,   word: 'آكل'},
-    {id: 'drink', img: IMG.drink, word: 'أشرب'},
-    {id: 'sleep', img: IMG.sleep, word: 'أنام'}
+    {id: 'eat',   img: IMG.eat,   word: 'eat'},
+    {id: 'drink', img: IMG.drink, word: 'drink'},
+    {id: 'sleep', img: IMG.sleep, word: 'sleep'}
   ];
   var leftCol = document.getElementById('matchLeft');
   var rightCol = document.getElementById('matchRight');
@@ -331,7 +331,7 @@
   shuffle(matchPairs).forEach(function(p){
     var b = document.createElement('button');
     b.className = 'pitem'; b.dataset.id = p.id;
-    b.setAttribute('aria-label', 'صورة: ' + p.word);
+    b.setAttribute('aria-label', 'Picture: ' + p.word);
     b.innerHTML = '<img src="' + p.img + '" alt="">';
     b.addEventListener('click', function(){
       if (b.classList.contains('done')) return;
@@ -347,30 +347,30 @@
     b.addEventListener('click', function(){
       if (b.classList.contains('done')) return;
       if (!selectedImg){
-        matchMsg.className = 'msg'; matchMsg.textContent = 'اختار الصورة الأول'; return;
+        matchMsg.className = 'msg'; matchMsg.textContent = 'Pick a picture first'; return;
       }
       if (selectedImg === p.id){
         b.classList.add('done');
         Array.prototype.forEach.call(leftCol.children, function(c){ if (c.dataset.id === p.id) c.classList.add('done'); c.classList.remove('sel'); });
         addStar(); solved += 1;
         matchMsg.className = 'msg';
-        matchMsg.textContent = solved === matchPairs.length ? 'خلصت كلهم! شاطر' : 'صح! كمان واحد';
-        speak(solved === matchPairs.length ? 'خلصت كلهم! شاطر' : 'صح');
+        matchMsg.textContent = solved === matchPairs.length ? 'You matched them all! Well done' : 'Yes! One more';
+        speak(solved === matchPairs.length ? 'You matched them all! Well done' : 'Yes');
         selectedImg = null;
       } else {
         b.classList.add('bad');
         setTimeout(function(){ b.classList.remove('bad'); }, 600);
-        matchMsg.className = 'msg bad'; matchMsg.textContent = 'قرّبنا! جرّب تاني';
-        speak('جرّب تاني');
+        matchMsg.className = 'msg bad'; matchMsg.textContent = 'So close! Try again';
+        speak('Try again');
       }
     });
     rightCol.appendChild(b);
   });
 
   var tfItems = [
-    {text: 'لما نبقى عطشان، بنشرب.', answer: true},
-    {text: 'لما نبقى جعانين، بننام.', answer: false},
-    {text: 'لما إيدينا تبقى وسخة، بنغسلها.', answer: true}
+    {text: 'When we are thirsty, we drink.', answer: true},
+    {text: 'When we are hungry, we sleep.', answer: false},
+    {text: 'When our hands are dirty, we wash them.', answer: true}
   ];
   var tfBox = document.getElementById('tfBox');
   tfItems.forEach(function(item){
@@ -378,19 +378,19 @@
     box.className = 'qbox';
     box.innerHTML = '<p class="qtitle">' + item.text + '</p>';
     var row = document.createElement('div'); row.className = 'tf';
-    var yes = document.createElement('button'); yes.textContent = 'صح';
-    var no = document.createElement('button'); no.textContent = 'غلط';
+    var yes = document.createElement('button'); yes.textContent = 'True';
+    var no = document.createElement('button'); no.textContent = 'False';
     var msg = document.createElement('div'); msg.className = 'msg';
     var done = false;
     function answer(choice, btn){
       if (done) return;
       if (choice === item.answer){
         done = true; btn.classList.add('ok'); addStar();
-        msg.className = 'msg'; msg.textContent = 'صح!'; speak('صح');
+        msg.className = 'msg'; msg.textContent = 'Yes!'; speak('Yes');
       } else {
         btn.classList.add('bad');
         setTimeout(function(){ btn.classList.remove('bad'); }, 600);
-        msg.className = 'msg bad'; msg.textContent = 'مش كده — فكّر تاني'; speak('فكر تاني');
+        msg.className = 'msg bad'; msg.textContent = 'Not quite — think again'; speak('Think again');
       }
     }
     yes.addEventListener('click', function(){ answer(true, yes); });
@@ -401,17 +401,17 @@
   });
 
   var quiz = [
-    {q: 'لما تكون جعان، إيه اللي محتاجه؟', opts: [
-      {t: 'آكل', img: IMG.eat}, {t: 'أشرب', img: IMG.drink}, {t: 'أنام', img: IMG.sleep}, {t: 'أغسل إيدي', img: IMG.wash}
+    {q: 'When you are hungry, what do you need?', opts: [
+      {t: 'eat', img: IMG.eat}, {t: 'drink', img: IMG.drink}, {t: 'sleep', img: IMG.sleep}, {t: 'wash', img: IMG.wash}
     ], correct: 0},
-    {q: 'مين صاحبنا اللي بيحب الموز؟', opts: [
+    {q: 'Which friend loves bananas?', opts: [
       {t: 'Gemi', img: IMG.gemi}, {t: 'Mia', img: IMG.mia}, {t: 'Rafi', img: IMG.rafi}, {t: 'Kiho', img: IMG.kiho}
     ], correct: 0},
-    {q: 'كلمة me معناها إيه؟', opts: [{t: 'أنا'}, {t: 'إنت'}, {t: 'هو'}], correct: 0},
-    {q: 'لما إيديك تبقى وسخة، تعمل إيه؟', opts: [
-      {t: 'أغسل إيدي', img: IMG.wash}, {t: 'أنام', img: IMG.sleep}, {t: 'آكل', img: IMG.eat}
+    {q: 'What does the word me mean?', opts: [{t: 'me'}, {t: 'you'}, {t: 'him'}], correct: 0},
+    {q: 'When your hands are dirty, what do you do?', opts: [
+      {t: 'wash', img: IMG.wash}, {t: 'sleep', img: IMG.sleep}, {t: 'eat', img: IMG.eat}
     ], correct: 0},
-    {q: 'مين بيطير؟', opts: [{t: 'Mia', img: IMG.mia}, {t: 'Gemi', img: IMG.gemi}, {t: 'Rafi', img: IMG.rafi}], correct: 0}
+    {q: 'Who can fly?', opts: [{t: 'Mia', img: IMG.mia}, {t: 'Gemi', img: IMG.gemi}, {t: 'Rafi', img: IMG.rafi}], correct: 0}
   ];
   quiz.forEach(function(item){
     var correctText = item.opts[item.correct];
@@ -428,13 +428,13 @@
       var pct = Math.round((qScore / quiz.length) * 100);
       var box = document.createElement('div');
       box.className = 'card score';
-      var word = pct >= 80 ? 'ممتاز!' : (pct >= 50 ? 'حلو أوي!' : 'حاول تاني، إنت تقدر!');
+      var word = pct >= 80 ? 'Excellent!' : (pct >= 50 ? 'Great job!' : 'Try again — you can do it!');
       box.innerHTML = '<div class="big">' + qScore + ' / ' + quiz.length + '</div>' +
                       '<p style="font-size:20px;margin:6px 0 2px">' + pct + '% — ' + word + '</p>' +
-                      '<p style="color:var(--muted);font-size:17px">جمعت ' + stars + ' نجمة</p>';
+                      '<p style="color:var(--muted);font-size:17px">You collected ' + stars + ' stars</p>';
       var again = document.createElement('button');
-      again.className = 'btn-main'; again.style.marginTop = '14px'; again.textContent = 'العب تاني';
-      again.addEventListener('click', function(){ qi = 0; qScore = 0; renderQuiz(); speak('يلا نلعب تاني'); });
+      again.className = 'btn-main'; again.style.marginTop = '14px'; again.textContent = 'Play again';
+      again.addEventListener('click', function(){ qi = 0; qScore = 0; renderQuiz(); speak("Let's play again"); });
       box.appendChild(again);
       quizBody.appendChild(box);
       speak(word);
@@ -455,12 +455,12 @@
         if (answered) return;
         if (i === item.correct){
           answered = true; b.classList.add('ok'); addStar(); qScore += 1;
-          msg.className = 'msg'; msg.textContent = 'صح!'; speak('صح');
+          msg.className = 'msg'; msg.textContent = 'Yes!'; speak('Yes');
           setTimeout(function(){ qi += 1; renderQuiz(); }, 800);
         } else {
           b.classList.add('bad');
           setTimeout(function(){ b.classList.remove('bad'); }, 600);
-          msg.className = 'msg bad'; msg.textContent = 'قرّبنا! جرّب تاني'; speak('جرّب تاني');
+          msg.className = 'msg bad'; msg.textContent = 'So close! Try again'; speak('Try again');
         }
       });
       opts.appendChild(b);
@@ -475,7 +475,7 @@
   pBtn.addEventListener('click', function(){
     var open = pPanel.classList.toggle('open');
     pBtn.setAttribute('aria-expanded', String(open));
-    pBtn.innerHTML = open ? 'إقفال' : '<svg aria-hidden="true" style="vertical-align:-3px;margin-inline-end:6px"><use href="#i-family"/></svg>للأهل';
+    pBtn.innerHTML = open ? 'Close' : '<svg aria-hidden="true" style="vertical-align:-3px;margin-inline-end:6px"><use href="#i-family"/></svg>For parents';
     if (open) pPanel.scrollIntoView({behavior: 'smooth', block: 'start'});
   });
 
